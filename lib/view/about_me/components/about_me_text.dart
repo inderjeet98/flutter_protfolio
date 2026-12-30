@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 class AnimatedAboutMeDescriptionText extends StatelessWidget {
@@ -6,18 +8,21 @@ class AnimatedAboutMeDescriptionText extends StatelessWidget {
   final double end;
   @override
   Widget build(BuildContext context) {
+    // Wraps to the screen on phones instead of running off the right edge.
+    final width = math.min(460.0, MediaQuery.sizeOf(context).width * 0.85);
     return TweenAnimationBuilder(
       tween: Tween(begin: start, end: end),
       duration: const Duration(milliseconds: 200),
       builder: (context, value, child) {
-        return Text(
-          "Hello! I'm a passionate Flutter developer skilled in Dart, \nFirebase, Clean Architecture, and cross-platform development. \n"
-          "I specialize in building high-performance, \nresponsive apps using state management tools like GetX and Bloc. \n"
-          "With experience in mobile and web technologies, \nI handle every step from concept to deployment.\n"
-          "\nLet's build something amazing together!",
-          maxLines: 6,
-          overflow: TextOverflow.ellipsis,
-          style: TextStyle(color: Colors.grey, wordSpacing: 2, fontSize: value),
+        return SizedBox(
+          width: width,
+          child: Text(
+            "Hello! I'm a Flutter developer with 5+ years of experience building Android, iOS and web apps from one codebase, with Node.js back ends. "
+            "I built KVS Samvaad – Parent Connect end to end for Kendriya Vidyalaya Sangathan, and it is now live on Google Play and the App Store. "
+            "I use Claude Code daily for coding, code review and tests.\n"
+            "\nLet's build something amazing together!",
+            style: TextStyle(color: Colors.grey, wordSpacing: 2, fontSize: value),
+          ),
         );
       },
     );

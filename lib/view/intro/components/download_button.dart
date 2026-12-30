@@ -1,8 +1,12 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../res/constants.dart';
+
+// The resume PDF is published with the site, from web/ in this project.
+const _resumeFile = 'Inderjeet-Flutter-Developer-Resume.pdf';
 
 class DownloadButton extends StatelessWidget {
   const DownloadButton({super.key});
@@ -10,7 +14,7 @@ class DownloadButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return InkWell(
       onTap: () {
-        launchUrl(Uri.parse('https://drive.google.com/file/d/11S5_ykdqDw8TMKwXNKdZETptonZx6VAB/view?usp=sharing'));
+        launchUrl(kIsWeb ? Uri.base.resolve(_resumeFile) : Uri.parse('https://inderjeet98.github.io/$_resumeFile'));
       },
       child: Container(
         alignment: Alignment.center,
@@ -35,7 +39,7 @@ class DownloadButton extends StatelessWidget {
             const SizedBox(
               width: defaultPadding / 3,
             ),
-            const Icon(
+            const FaIcon(
               FontAwesomeIcons.download,
               color: Colors.white70,
               size: 15,

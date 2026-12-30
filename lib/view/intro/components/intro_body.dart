@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../res/constants.dart';
 import '../../../view model/responsive.dart';
 import 'animated_texts_componenets.dart';
+import 'background/phone_showcase.dart';
 import 'combine_subtitle.dart';
 import 'description_text.dart';
 import 'download_button.dart';
@@ -38,9 +39,17 @@ class IntroBody extends StatelessWidget {
             ],
           ),
         ),
-        const Spacer(),
+        // The free space beside the text holds the background's phone. Mobile widths have no
+        // room for it here, and the backdrop shows a small one beside the picture instead.
+        Expanded(
+          child: Responsive.isLargeMobile(context)
+              ? const SizedBox.shrink()
+              : Responsive.isDesktop(context)
+                  ? const PhoneShowcase() // its cards float up and right, behind the picture
+                  : const PhoneShowcase(drift: Offset(-0.25, -1.2)), // here the page ends to its right, so straight up
+        ),
         if (Responsive.isDesktop(context)) const AnimatedImageContainer(),
-        const Spacer()
+        if (Responsive.isDesktop(context)) const Spacer(),
       ],
     );
   }

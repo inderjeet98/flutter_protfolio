@@ -16,6 +16,8 @@ class PersonalInfo extends StatelessWidget {
         AreaInfoText(title: 'Email', text: 'rrohilla98@gmail.com'),
         AreaInfoText(title: 'LinkedIn', text: '@inderjeet-rohilla'),
         AreaInfoText(title: 'Github', text: '@inderjeet98'),
+        AreaInfoText(title: 'Location', text: 'New Delhi, India'),
+        AreaInfoText(title: 'Languages', text: 'English, Hindi'),
         SizedBox(height: defaultPadding),
         Text('Skills', style: TextStyle(color: Colors.white)),
         SizedBox(height: defaultPadding),

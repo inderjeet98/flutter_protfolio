@@ -32,7 +32,7 @@ class ConnectButton extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
-                const Icon(
+                const FaIcon(
                   FontAwesomeIcons.whatsapp,
                   color: Colors.greenAccent,
                   size: 15,

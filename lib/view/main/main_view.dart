@@ -21,7 +21,8 @@ class MainView extends StatelessWidget {
                 height: 80,
                 child: TopNavigationBar(),
             ),
-            if(Responsive.isLargeMobile(context))  const Row(children: [Spacer(),NavigationButtonList(),Spacer()],),
+            // Scales the menu down on narrow phones so the last button is not cut off.
+            if(Responsive.isLargeMobile(context))  const Center(child: FittedBox(fit: BoxFit.scaleDown, child: NavigationButtonList())),
             Expanded(
                 flex: 9,
                 child: PageView(

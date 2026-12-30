@@ -13,7 +13,7 @@ class KnowledgeText extends StatelessWidget {
         children: [
           SvgPicture.asset('assets/icons/check.svg'),
           const SizedBox(width: defaultPadding / 2),
-          Text(knowledge),
+          Expanded(child: Text(knowledge)),
         ],
       ),
     );

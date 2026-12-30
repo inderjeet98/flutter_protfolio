@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_portfolio/view/projects/components/project_deatail.dart';
 import 'package:get/get.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../../model/project_model.dart';
 import '../../../res/constants.dart';
 import '../../../view model/getx_controllers/projects_controller.dart';
@@ -17,7 +18,12 @@ class ProjectStack extends StatelessWidget {
         controller.onHover(index, value);
       },
       onTap: () {
-        ImageViewer(context,projectList[index].image);
+        final project = projectList[index];
+        if (project.image.isNotEmpty) {
+          ImageViewer(context, project.image);
+        } else if (project.link.isNotEmpty) {
+          launchUrl(Uri.parse(project.link));
+        }
       },
       borderRadius: BorderRadius.circular(30),
       child: AnimatedContainer(

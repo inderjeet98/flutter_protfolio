@@ -10,7 +10,8 @@ class CustomDrawer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Drawer(
-      backgroundColor: primaryColor,
+      // Same colour as the content, so a window taller than the content shows no white strip below it.
+      backgroundColor: bgColor,
       child: SingleChildScrollView(
         child: Column(
           children: [
