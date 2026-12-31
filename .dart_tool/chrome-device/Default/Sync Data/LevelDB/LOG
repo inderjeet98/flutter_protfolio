@@ -1,2 +1,5 @@
-2026/12/29-14:56:27.364 17a392 Creating DB /private/var/folders/kr/z91rnx8513lfwjp8h5wk1gt80000gn/T/flutter_tools.aPDVzM/flutter_tools_chrome_device.Qn0716/Default/Sync Data/LevelDB since it was missing.
-2026/12/29-14:56:27.372 17a392 Delete type=3 #1
+2026/12/30-09:52:52.984 2e886 Recovering log #3
+2026/12/30-09:52:52.984 2e886 Level-0 table #5: started
+2026/12/30-09:52:52.987 2e886 Level-0 table #5: 178 bytes OK
+2026/12/30-09:52:52.991 2e886 Delete type=0 #3
+2026/12/30-09:52:52.991 2e886 Delete type=3 #2

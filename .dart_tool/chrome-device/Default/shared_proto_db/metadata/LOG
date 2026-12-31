@@ -1,2 +1,5 @@
-2026/12/29-14:56:27.663 17a391 Creating DB /private/var/folders/kr/z91rnx8513lfwjp8h5wk1gt80000gn/T/flutter_tools.aPDVzM/flutter_tools_chrome_device.Qn0716/Default/shared_proto_db/metadata since it was missing.
-2026/12/29-14:56:27.680 17a391 Delete type=3 #1
+2026/12/30-09:52:53.238 2e882 Recovering log #3
+2026/12/30-09:52:53.238 2e882 Level-0 table #5: started
+2026/12/30-09:52:53.238 2e882 Level-0 table #5: 425 bytes OK
+2026/12/30-09:52:53.241 2e882 Delete type=0 #3
+2026/12/30-09:52:53.241 2e882 Delete type=3 #2

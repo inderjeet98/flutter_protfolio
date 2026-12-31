@@ -1,2 +1,5 @@
-2026/12/29-14:56:27.754 17a396 Creating DB /private/var/folders/kr/z91rnx8513lfwjp8h5wk1gt80000gn/T/flutter_tools.aPDVzM/flutter_tools_chrome_device.Qn0716/Default/Service Worker/Database since it was missing.
-2026/12/29-14:56:27.795 17a396 Delete type=3 #1
+2026/12/30-09:52:52.986 2e895 Recovering log #3
+2026/12/30-09:52:52.986 2e895 Level-0 table #5: started
+2026/12/30-09:52:52.988 2e895 Level-0 table #5: 1260 bytes OK
+2026/12/30-09:52:52.991 2e895 Delete type=0 #3
+2026/12/30-09:52:52.991 2e895 Delete type=3 #2
